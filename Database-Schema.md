@@ -15,7 +15,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
   
-## `Stories`
+## `Journals`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -37,14 +37,14 @@
 | `id`                  | integer   | not null, primary key          |
 | `body`                | integer   | not null, primary key          |
 | `user_id`             | integer   | not null, indexed, foreign key |
-| `story_id`            | integer   | not null, indexed, foreign key |             
+| `journal_id`          | integer   | not null, indexed, foreign key |             
 | `parent_comment_id`   | integer   | not null, indexed, foreign key |             
 | `created_at`          | datetime  | not null                       |
 | `updated_at`          | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `story_id` references `stories`
-+ index on `[:story_id, :user_id], unique: true`
++ `journal_id` references `Journals`
++ index on `[:journal_id, :user_id], unique: true`
 + index on `:parent_comment_id`
 
 
@@ -53,13 +53,13 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `story_id`        | integer   | not null, indexed, foreign key |             
+| `journal_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `story_id` references `stories`
-+ index on `[:story_id, :user_id], unique: true`
++ `journal_id` references `Journals`
++ index on `[:journal_id, :user_id], unique: true`
 
 
 ## `Categories`
