@@ -6,7 +6,7 @@
        1: {
          id: 1,
          name: "IvanGoGreen",
-         upvotedJournals: [3, 4],
+         thumbedJournals: [3, 4],
          authoredJournals: [1, 2]
        },
        2: {
