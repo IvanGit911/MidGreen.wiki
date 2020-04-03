@@ -13,7 +13,7 @@ MidGreen, a Medium clone, is a sustainability journalism application that allows
 ## 3. Journals
 * user could publish journals
 * user could search journals by title
-* journals are under different tags
+* journals are under different categories
 
 ## 4. Comments
 * user could comment on journal 
@@ -28,8 +28,8 @@ MidGreen, a Medium clone, is a sustainability journalism application that allows
 * user could thumb journal for several times
 * authors could not thumb their own journals
 
-## 7. Tag
-* journals are under different tags
+## 7. Categories
+* journals are under different categories
 
 ## 8. Production README
 
