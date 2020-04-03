@@ -38,7 +38,7 @@
 | `body`                | integer   | not null, primary key          |
 | `user_id`             | integer   | not null, indexed, foreign key |
 | `journal_id`          | integer   | not null, indexed, foreign key |             
-| `parent_comment_id`   | integer   | not null, indexed, foreign key |             
+| `parent_comment_id`   | integer   | indexed, foreign key           |             
 | `created_at`          | datetime  | not null                       |
 | `updated_at`          | datetime  | not null                       |
 
@@ -48,7 +48,7 @@
 + index on `:parent_comment_id`
 
 
-## `Upvotes`
+## `Thumbs`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
