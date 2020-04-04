@@ -12,7 +12,7 @@
        2: {
          id: 2,
          name: "Saveearth",
-         upvotedJournals: [2, 4],
+         thumbedJournals: [2, 4],
          authoredJournals: [3]
        },
       journals: {
@@ -53,7 +53,7 @@
          body: "Sustainability is future."
       },
     }
-    upvotes: {
+    thumbs: {
       id: 3,
       journalId: 5,
       userId: 2
