@@ -8,8 +8,8 @@
 
 ### `users`
 + `POST /api/users` - sign up
-+ `GET /API/users/:user_id` - account profile 
-+ `PATCH /API/users/:user_id` - change user profile 
++ `GET /api/users/:user_id` - account profile 
++ `PATCH /api/users/:user_id` - change user profile 
 
 ### `session`
 + `POST /api/session` - log in
