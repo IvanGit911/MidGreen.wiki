@@ -9,6 +9,7 @@
 ### `users`
 + `POST /api/users` - sign up
 + `GET /API/users/:id` - account profile 
++ `PATCH /API/users/:id` - change user profile 
 + `GET /api/users/id/journals` - show author's journals
 
 ### `session`
