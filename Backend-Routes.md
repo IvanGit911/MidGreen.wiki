@@ -8,9 +8,8 @@
 
 ### `users`
 + `POST /api/users` - sign up
-+ `GET /API/users/:id` - account profile 
-+ `PATCH /API/users/:id` - change user profile 
-+ `GET /api/users/id/journals` - show author's journals
++ `GET /API/users/:user_id` - account profile 
++ `PATCH /API/users/:user_id` - change user profile 
 
 ### `session`
 + `POST /api/session` - log in
@@ -18,15 +17,14 @@
 
 
 ### `categories`
-+ `GET /api/categories` - catogory index page
++ `GET /api/categories/:category_id` - category show page with journals
 
 ### `journals`
-+ `GET /api/categories/id/journals` - show all the journals under category
-+ `GET /api/journals/:id` - show the journal
++ `GET /api/journals/:journal_id` - show the journal
 + `POST /api/journals` - publish a journal
 + `PATCH /api/journals/:id` - edit a journal (only author could edit)
-+ `DELETE /api/journals/:id` - remove a journal (only author could edit)
++ `DELETE /api/journals/:id` - remove a journal (only author could delete)
 
 ### `follows`
-+ `POST /api/users/:id/thumbs` - follow a author
-+ `DELETE /api/users/:id/likes` - unfollow a author
++ `POST /api/users/:user_id/follows` - follow a author
++ `DELETE /api/users/:user_id/follows` - unfollow a author
